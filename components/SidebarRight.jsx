@@ -1,6 +1,6 @@
 import React from 'react';
 import { getEffectiveLineStyle } from '../constants';
-import '../index.css';
+import '../main.css';
 
 export const SidebarRight = ({ selectedShape, onUpdateShape, onDelete, onDuplicate }) => {
   if (!selectedShape) {

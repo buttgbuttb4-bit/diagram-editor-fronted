@@ -1,0 +1,383 @@
+/* ShapeRenderer Styles */
+.shape-base {
+  width: 100%;
+  height: 100%;
+  border-style: solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  line-height: 1.2;
+  white-space: pre-wrap;
+  pointer-events: none;
+  text-align: center;
+}
+
+.shape-connector {
+  background-color: transparent;
+  border-width: 0;
+}
+
+.shape-content {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape-svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+}
+
+.shape-text {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Specific Shape Styles */
+.shape-square {
+  border-radius: 4px;
+}
+
+.shape-rounded-rect {
+  border-radius: 16px;
+}
+
+.shape-terminator {
+  border-radius: 9999px;
+}
+
+.shape-circle {
+  border-radius: 50%;
+}
+
+.shape-state {
+  border-radius: 8px;
+}
+
+.shape-state-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.shape-state-divider {
+  flex: 1;
+  width: 80%;
+  margin: 0 auto;
+  max-height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid;
+}
+
+.shape-state-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape-parallelogram {
+  transform: skew(-20deg);
+  transform-origin: center;
+}
+
+.shape-parallelogram-content {
+  transform: skew(20deg);
+}
+
+.shape-list-title {
+  position: absolute;
+  top: 12%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+.shape-list-items {
+  position: absolute;
+  top: 38%;
+  left: 10%;
+  right: 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.shape-uml-class-title {
+  position: absolute;
+  top: 8%;
+  left: 5%;
+  right: 5%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.shape-uml-class-attributes {
+  position: absolute;
+  top: 36%;
+  left: 5%;
+  right: 5%;
+  height: 25%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+}
+
+.shape-uml-class-methods {
+  position: absolute;
+  top: 69%;
+  left: 5%;
+  right: 5%;
+  height: 25%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+}
+
+.shape-transition-text {
+  position: absolute;
+  top: -20px;
+  width: 100%;
+  text-align: center;
+}
+
+.shape-actor-text {
+  position: absolute;
+  bottom: -20px;
+  width: 200%;
+  left: -50%;
+  text-align: center;
+}
+
+.shape-execution-text {
+  position: absolute;
+  bottom: -20px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Shape Icon Styles */
+.shape-icon {
+  width: 100%;
+  height: 2rem;
+}
+
+.shape-icon-rectangle {
+  border: 2px solid #64748b;
+  border-radius: 0.375rem;
+  background-color: #f8fafc;
+}
+
+.shape-icon-pill {
+  border: 1px solid #cbd5e1;
+  border-radius: 9999px;
+  background-color: white;
+}
+
+.shape-icon-rect {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.375rem;
+  background-color: white;
+}
+
+.shape-icon-rounded-rect {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+  background-color: white;
+}
+
+.shape-icon-diamond {
+  border: 2px solid #64748b;
+  background-color: #f8fafc;
+  clip-path: polygon(50% 10%, 90% 50%, 50% 90%, 10% 50%);
+}
+
+.shape-icon-parallelogram {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.125rem;
+  background-color: white;
+  transform: skew(-15deg);
+}
+
+.shape-icon-skew {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.125rem;
+  background-color: white;
+  transform: skew(-20deg);
+}
+
+.shape-icon-state {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.375rem;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 0.25rem;
+}
+
+.shape-icon-state-divider {
+  width: 100%;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.shape-icon-square {
+  border: 2px solid #64748b;
+  background-color: #f8fafc;
+  border-radius: 0.125rem;
+}
+
+.shape-icon-circle {
+  border: 2px solid #64748b;
+  background-color: #f8fafc;
+  border-radius: 50%;
+}
+
+.shape-icon-usecase-oval {
+  border: 2px solid #64748b;
+  background-color: #f8fafc;
+  border-radius: 50%;
+  width: 90%;
+  height: 75%;
+}
+
+.shape-icon-actor {
+  width: 100%;
+  height: 2rem;
+  color: #334155;
+}
+
+.shape-icon-human {
+  width: 100%;
+  height: 100%;
+  color: #334155;
+}
+
+.shape-icon-triangle {
+  background-color: white;
+  clip-path: polygon(50% 15%, 85% 85%, 15% 85%);
+  border: 1px solid #cbd5e1;
+}
+
+.shape-icon-hexagon {
+  padding: 0.25rem;
+}
+
+.shape-icon-cylinder {
+  padding: 0.25rem;
+}
+
+.shape-icon-cloud {
+  padding: 0.25rem;
+}
+
+.shape-icon-document {
+  padding: 0.25rem;
+}
+
+.shape-icon-cube {
+  padding: 0.25rem;
+}
+
+.shape-icon-trapezoid {
+  background-color: white;
+  clip-path: polygon(30% 15%, 70% 15%, 85% 85%, 15% 85%);
+  border: 1px solid #cbd5e1;
+}
+
+.shape-icon-callout {
+  padding: 0.25rem;
+}
+
+.shape-icon-list {
+  padding: 0.25rem;
+}
+
+.shape-icon-star {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape-icon-star span {
+  color: #cbd5e1;
+  font-size: 2.5rem !important;
+}
+
+.shape-icon-arrow {
+  padding: 0.5rem;
+}
+
+.shape-icon-start-node {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape-icon-start-node-circle {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background-color: #334155;
+}
+
+.shape-icon-end-node {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape-icon-end-node-outer {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  border: 2px solid #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shape-icon-end-node-inner {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 50%;
+  background-color: #334155;
+}
+
+.shape-icon-fallback {
+  width: 100%;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+}
+
+.shape-icon-fallback-text {
+  font-size: 1.25rem;
+  line-height: 1;
+}

@@ -1,7 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { DEFAULT_SHAPE_PROPS } from '../constants';
 import { ShapeRenderer } from './ShapeRenderer';
-import '../index.css';
+import '../main.css';
 
 // Utility functions for orthogonal routing
 const getShapeCenter = (shape) => ({

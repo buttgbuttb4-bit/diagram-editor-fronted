@@ -1,6 +1,6 @@
 import React from 'react';
 import { getConnectorLinePresentation, getEffectiveLineStyle } from '../constants';
-import '../index.css';
+import '../main.css';
 
 // Utility functions for orthogonal routing
 const getShapeCenter = (shape) => ({

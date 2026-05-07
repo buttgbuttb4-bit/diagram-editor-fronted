@@ -1,0 +1,13 @@
+/* Main CSS file - imports all separated CSS modules */
+
+/* App layout and structure */
+@import url('./app.css');
+
+/* Canvas and drawing area styles */
+@import url('./canvas.css');
+
+/* Shape and shape icon styles */
+@import url('./shapes.css');
+
+/* Sidebar (left and right) styles */
+@import url('./sidebar.css');

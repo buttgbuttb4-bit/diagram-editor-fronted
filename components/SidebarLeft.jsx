@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { LIBRARY_CATEGORIES } from '../constants';
-import '../index.css';
+import '../main.css';
 
 export const SidebarLeft = ({ onDragStart }) => {
   const handleSave = () => {

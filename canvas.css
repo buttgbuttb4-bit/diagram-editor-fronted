@@ -1,0 +1,171 @@
+/* Canvas Container */
+.canvas-container {
+  flex: 1;
+  background-color: #f8fafc;
+  position: relative;
+  overflow: hidden;
+  background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: 10px 10px;
+}
+
+/* Canvas Render Area */
+.canvas-render-area {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: top left;
+}
+
+/* Shape Container */
+.shape-container {
+  position: absolute;
+  cursor: grab;
+}
+
+.shape-container.dragging {
+  cursor: grabbing;
+}
+
+.shape-container.selected {
+  z-index: 10;
+}
+
+.shape-container:not(.selected) {
+  z-index: 1;
+}
+
+/* Document Textarea */
+.document-textarea {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80%;
+  border: none;
+  outline: none;
+  resize: none;
+  background-color: transparent;
+  line-height: 1.2;
+  padding: 0;
+  margin: 0;
+  overflow: auto;
+}
+
+/* Resize Handles */
+.resize-handle {
+  pointer-events: auto;
+}
+
+.connector-handle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  cursor: move;
+  background-color: white;
+  border: 2px solid #137fec;
+  z-index: 1000;
+  pointer-events: auto;
+  transform: translate(-50%, -50%);
+}
+
+.connector-handle[title="Top"],
+.connector-handle[title="Bottom"] {
+  cursor: ns-resize;
+}
+
+.connector-handle[title="Left"],
+.connector-handle[title="Right"] {
+  cursor: ew-resize;
+}
+
+.corner-handle-top-left {
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  cursor: nw-resize;
+  background-color: white;
+  border: 1px solid #137fec;
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+.corner-handle-top-right {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  cursor: ne-resize;
+  background-color: white;
+  border: 1px solid #137fec;
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+.corner-handle-bottom-left {
+  position: absolute;
+  bottom: -4px;
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  cursor: sw-resize;
+  background-color: white;
+  border: 1px solid #137fec;
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+.corner-handle-bottom-right {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  cursor: se-resize;
+  background-color: white;
+  border: 1px solid #137fec;
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+/* Empty State */
+.empty-canvas {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.empty-canvas-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.empty-canvas-icon {
+  color: #cbd5e1;
+  font-size: 4rem !important;
+}
+
+.empty-canvas-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Resize Handles Container */
+.resize-handles-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}

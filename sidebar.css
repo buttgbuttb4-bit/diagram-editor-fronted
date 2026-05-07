@@ -1,0 +1,470 @@
+/* SidebarLeft Styles */
+.sidebar-left {
+  width: 16rem;
+  flex-shrink: 0;
+  background-color: white;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  height: 100%;
+}
+
+.sidebar-header {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sidebar-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0.5rem;
+  user-select: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.sidebar-content::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar-category {
+  display: flex;
+  flex-direction: column;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.sidebar-category:last-child {
+  border-bottom: none;
+}
+
+.sidebar-category-header {
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.sidebar-category-header:hover {
+  background-color: #f1f5f9;
+}
+
+.sidebar-category-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+.sidebar-category-icon {
+  color: #94a3b8;
+  transition: transform 0.2s;
+}
+
+.sidebar-category-icon.open {
+  transform: rotate(180deg);
+}
+
+.sidebar-items-grid {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+
+.sidebar-items-grid.basic,
+.sidebar-items-grid.arrows {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.sidebar-items-grid:not(.basic):not(.arrows) {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.sidebar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  cursor: grab;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+  min-width: 0;
+  width: 100%;
+}
+
+.sidebar-item:hover {
+  background-color: #f1f5f9;
+  border-color: #e2e8f0;
+}
+
+.sidebar-item:active {
+  cursor: grabbing;
+}
+
+.sidebar-item-icon {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  overflow: hidden;
+  position: relative;
+}
+
+.sidebar-item-icon.basic,
+.sidebar-item-icon.arrows {
+  aspect-ratio: 1;
+}
+
+.sidebar-item-icon:not(.basic):not(.arrows) {
+  height: 2.5rem;
+}
+
+.sidebar-item-name {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.sidebar-footer {
+  padding: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.sidebar-footer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-footer-button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  color: #475569;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.sidebar-footer-button:hover {
+  background-color: #f1f5f9;
+}
+
+.sidebar-footer-button-icon {
+  font-size: 1.25rem !important;
+}
+
+.sidebar-footer-button-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* SidebarRight Styles */
+.sidebar-right {
+  width: 16rem;
+  flex-shrink: 0;
+  background-color: white;
+  border-left: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  height: 100%;
+}
+
+.sidebar-header {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.5rem;
+}
+
+.sidebar-tabs {
+  display: flex;
+  background-color: #f1f5f9;
+  border-radius: 0.5rem;
+  padding: 0.25rem;
+}
+
+.sidebar-tab {
+  flex: 1;
+  text-align: center;
+  font-size: 0.875rem;
+  padding: 0.375rem 0;
+  border-radius: 0.375rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.sidebar-tab.active {
+  font-weight: 600;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  color: #3b82f6;
+}
+
+.sidebar-tab:not(.active) {
+  font-weight: 500;
+  color: #475569;
+}
+
+.sidebar-right-empty {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  opacity: 0.5;
+}
+
+.sidebar-right-empty-icon {
+  font-size: 4rem !important;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-right-empty-text {
+  font-size: 0.875rem;
+}
+
+.sidebar-right-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.sidebar-right-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-right-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-right-content::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.sidebar-right-content::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.sidebar-properties {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.property-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.property-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.property-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.property-color-input {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  border: 2px solid #e2e8f0;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.property-color-info {
+  flex: 1;
+}
+
+.property-color-label {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.property-color-value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+  text-transform: uppercase;
+}
+
+.property-width-group {
+  width: 4rem;
+}
+
+.property-label {
+  font-size: 0.75rem;
+  color: #64748b;
+  display: block;
+}
+
+.property-input-wrapper {
+  position: relative;
+}
+
+.property-input {
+  width: 100%;
+  height: 2rem;
+  font-size: 0.875rem;
+  border-radius: 0.375rem;
+  background-color: #f1f5f9;
+  border: none;
+  padding-left: 0.5rem;
+  padding-right: 1.5rem;
+}
+
+.property-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.property-input-suffix {
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.property-select {
+  width: 100%;
+  height: 2.25rem;
+  font-size: 0.875rem;
+  border-radius: 0.375rem;
+  background-color: #f1f5f9;
+  border: none;
+}
+
+.property-select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.property-description {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.property-textarea {
+  width: 100%;
+  font-size: 0.875rem;
+  border-radius: 0.375rem;
+  background-color: #f1f5f9;
+  border: none;
+  padding: 0.5rem;
+  resize: none;
+}
+
+.property-textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.uml-class-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.uml-class-field {
+  margin-bottom: 0.25rem;
+}
+
+.property-font-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.transform-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.sidebar-right-footer {
+  padding: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.sidebar-right-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.25rem;
+}
+
+.sidebar-right-action-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.sidebar-right-action-button:hover {
+  background-color: #f1f5f9;
+}
+
+.sidebar-right-action-button.delete:hover {
+  background-color: #fef2f2;
+}
+
+.sidebar-right-action-icon {
+  font-size: 1.25rem !important;
+  color: #475569;
+  transition: color 0.2s;
+}
+
+.sidebar-right-action-button:hover .sidebar-right-action-icon {
+  color: #1e293b;
+}
+
+.sidebar-right-action-button.delete:hover .sidebar-right-action-icon {
+  color: #ef4444;
+}
+
+.sidebar-right-action-text {
+  font-size: 0.75rem;
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.sidebar-right-action-button:hover .sidebar-right-action-text {
+  color: #1e293b;
+}
+
+.sidebar-right-action-button.delete:hover .sidebar-right-action-text {
+  color: #ef4444;
+}

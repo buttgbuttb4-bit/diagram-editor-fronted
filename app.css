@@ -1,0 +1,154 @@
+/* App.tsx Styles */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  z-index: 30;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #1e293b;
+}
+
+.app-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.app-control-button {
+  display: flex;
+  height: 2.25rem;
+  width: 2.25rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background-color: #f1f5f9;
+  padding: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.app-control-button:hover {
+  background-color: #e2e8f0;
+}
+
+.app-control-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.app-control-button:disabled:hover {
+  background-color: #f1f5f9;
+}
+
+.app-control-icon {
+  color: #475569;
+}
+
+.app-main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.app-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding: 0.25rem 1rem;
+  background-color: white;
+  z-index: 10;
+  box-shadow: 0 -1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.app-footer-text {
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.app-footer-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.app-footer-button {
+  display: flex;
+  height: 2rem;
+  width: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+
+.app-footer-button:hover {
+  background-color: #f1f5f9;
+}
+
+.app-footer-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.app-footer-button:disabled:hover {
+  background-color: transparent;
+}
+
+.app-footer-button.delete:disabled {
+  color: #94a3b8;
+}
+
+.app-footer-button.delete:disabled:hover {
+  color: #94a3b8;
+}
+
+.app-footer-icon {
+  font-size: 1.25rem;
+}
+
+.app-footer-button.delete:not(:disabled) {
+  color: #ef4444;
+}
+
+.app-footer-button.delete:not(:disabled):hover {
+  background-color: #fef2f2;
+}
+
+.app-body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #f6f7f8; /* same as your light background */
+  color: #1e293b;            /* similar to slate-800 */
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
